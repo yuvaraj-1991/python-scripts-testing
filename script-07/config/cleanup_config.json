@@ -1,0 +1,8 @@
+{
+    "log_directory": "test-data/app-logs",
+    "archive_directory": "test-data/archived",
+    "retention_days": 30,
+    "archive_format": "tar.gz",
+    "delete_after_verification": false,
+    "report_directory": "reports"
+}
